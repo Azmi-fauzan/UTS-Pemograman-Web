@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css"> 
+<title> Project UTS-1 </title>
+
+<style>
+body {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+footer {
+margin-top: auto;
+}
+
+.center-btn {
+    display: flex;
+    justify-content: center;   /* horizontal center */
+    align-items: center;       /* vertical center (opsional) */
+    margin-top: 20px;
+}
+
+.info-img {
+    width: 100%;
+    height: 200px;          /* ukuran seragam untuk semua gambar */
+    object-fit: contain;    /* gambar tidak terpotong */
+    background-color: #fff; /* opsional */
+    padding: 10px;          /* supaya tidak mepet */
+}
+</style>
+
+
+</head>
+
+
+<body class="d-flex flex-column min-vh-100">
+
+ <nav class="navbar navbar-dark bg-dark navbar-expand-lg">
+ <div class="container">
+ <a class="navbar-brand" href="#">Perusahaan Kipas Angin</a>
+ <div class="collapse navbar-collapse">
+ <ul class="navbar-nav ms-auto">
+ <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+ <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+ </ul>
+ </div>
+ </div>
+ </nav>
+
+
+ <main class="container mt-4 flex-grow-1">
+  <h2 class="text-center mb-4">Produk Perusahaan</h2>
+ <div class="row g-4">
+ <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="images/info1.png" class="card-img-top info-img" alt="Ceiling Fan">
+            <div class="card-body text-center">
+                <h5 class="card-title">Ceiling Fan Atau Kipas Gantung</h5>
+                <a href="informasi1.html" class="btn btn-primary">Lihat Detail</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="images/info2.png" class="card-img-top info-img" alt="Wall Fan">
+            <div class="card-body text-center">
+                <h5 class="card-title">Wall Fan Atau Kipas Dinding</h5>
+                <a href="informasi2.html" class="btn btn-primary">Lihat Detail</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="images/info3.png" class="card-img-top info-img" alt="Floor Fan">
+            <div class="card-body text-center">
+                <h5 class="card-title">Floor Fan Atau Kipas Angin Lantai</h5>
+                <a href="informasi3.html" class="btn btn-primary">Lihat Detail</a>
+            </div>
+        </div>
+    </div>
+
+ </div>
+
+
+ <!-- ABOUT COMPANY BOX (PERSEGI PANJANG) -->
+<div class="container mb-4">
+    <div class="p-4 shadow-sm" 
+         style="
+            border: 1px solid #ddd; 
+            border-radius: 8px;
+            background-color: #ffffff;
+            width: 100%;
+        ">
+        
+        <h4 class="text-center mb-3">About Company</h4>
+
+        <p style="text-align: justify;">
+            Perusahaan Kipas Angin adalah produsen perlengkapan sirkulasi udara 
+            yang berfokus pada pembuatan kipas angin berkualitas tinggi seperti 
+            ceiling fan, wall fan, dan floor fan. Dengan pengalaman lebih dari 
+            satu dekade, kami berkomitmen menghasilkan produk yang awet, hemat 
+            energi, serta nyaman digunakan untuk kebutuhan rumah tangga maupun 
+            perkantoran.
+            <br><br>
+            Mengutamakan teknologi terkini dan kontrol kualitas ketat, perusahaan 
+            kami terus berinovasi dalam menghadirkan desain kipas angin modern 
+            dengan performa optimal. Kepuasan pelanggan dan kenyamanan lingkungan 
+            adalah prioritas utama dalam setiap produk yang kami kembangkan.
+        </p>
+    </div>
+</div>
+
+    </main>
+
+ <footer class="bg-dark text-white text-center p-3 mt-auto">
+         ©Copyright by 23552011349_Azmi Fauzan_23CNSB
+    </footer>
+
+
+</body>
+</html>

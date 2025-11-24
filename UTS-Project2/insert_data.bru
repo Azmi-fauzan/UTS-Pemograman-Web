@@ -1,0 +1,23 @@
+meta {
+  name: insert_data
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost/UTS-Project2/flow/input_data.php
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  id: 5
+  Nbarang: jjj
+  Dbarang: kkk
+  filename: @file(C:\Users\kokor\OneDrive\Pictures\Screenshots\Screenshot 2023-11-17 212931.png)
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

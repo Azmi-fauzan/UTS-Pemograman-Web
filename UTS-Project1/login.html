@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+<link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css"> 
+
+
+<style>
+body {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+footer {
+margin-top: auto;
+}
+</style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+<div class="container mt-5" style="max-width: 450px;">
+<h3 class="text-center mb-4">Login</h3>
+<div class="card p-4 shadow">
+<div class="mb-3">
+<label>Username</label>
+<input type="text" id="username" class="form-control">
+</div>
+<div class="mb-3">
+<label>Password</label>
+<input type="password" id="password" class="form-control">
+</div>
+<button class="btn btn-primary w-100" onclick="login()">Login</button>
+</div>
+</div>
+
+
+<script>
+function login() {
+let user = document.getElementById("username").value;
+let pass = document.getElementById("password").value;
+
+
+if (user === "admin" && pass === "123") {
+alert("Login Berhasil!");
+window.location.href = "menu.html";
+} else {
+alert("Username atau Password salah!");
+}
+}
+</script>
+
+
+ <footer class="bg-dark text-white text-center p-3 mt-auto">
+         ©Copyright by 23552011349_Azmi Fauzan_23CNSB
+    </footer>
+
+
+</body>
+</html>
